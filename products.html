@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>فروشگاه محصولات | الکتریکی بهمنی</title>
+    <meta name="description" content="مشاهده تمام محصولات الکتریکی بهمنی با امکان جستجو، فیلتر دسته‌بندی، محدوده قیمت، برند و مرتب‌سازی." />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="products">
+    <header id="site-header"></header>
+
+    <main>
+      <section class="page-header">
+        <div class="container">
+          <div class="shop-header-bar">
+            <div>
+              <h1>فروشگاه محصولات</h1>
+              <p>تمام تجهیزات الکتریکی مورد نیازتان را در الکتریکی بهمنی پیدا کنید.</p>
+            </div>
+            <div class="shop-inline-search">
+              <input type="search" id="shop-search-input" placeholder="جستجوی نام محصول یا کد کالا..." aria-label="جستجوی محصول" />
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </div>
+          </div>
+          <div class="category-chips" id="shop-category-chips" role="group" aria-label="فیلتر سریع دسته‌بندی"></div>
+        </div>
+      </section>
+
+      <section class="section section-soft" style="padding-top: 32px;">
+        <div class="container">
+          <div class="shop-layout">
+            <aside class="filter-sidebar" aria-label="فیلتر محصولات">
+              <div class="filter-head">
+                <h3>فیلتر محصولات</h3>
+                <button type="button" class="filter-reset-btn" id="filter-reset-btn">حذف فیلترها</button>
+              </div>
+
+              <div class="filter-group">
+                <label class="filter-label" for="filter-category">دسته‌بندی محصولات</label>
+                <select id="filter-category" class="filter-select"></select>
+              </div>
+
+              <div class="filter-group">
+                <label class="filter-label" for="filter-price-preset">محدوده قیمت</label>
+                <select id="filter-price-preset" class="filter-select">
+                  <option value="all">همه قیمت‌ها</option>
+                  <option value="0-300000">تا ۳۰۰ هزار تومان</option>
+                  <option value="300000-700000">۳۰۰ تا ۷۰۰ هزار تومان</option>
+                  <option value="700000-1500000">۷۰۰ هزار تا ۱.۵ میلیون تومان</option>
+                  <option value="1500000-10000000">بالای ۱.۵ میلیون تومان</option>
+                </select>
+                <div class="price-range-inputs" style="margin-top:8px;">
+                  <input type="text" id="filter-min-price" class="filter-input" placeholder="از (تومان)" inputmode="numeric" aria-label="حداقل قیمت" />
+                  <input type="text" id="filter-max-price" class="filter-input" placeholder="تا (تومان)" inputmode="numeric" aria-label="حداکثر قیمت" />
+                </div>
+              </div>
+
+              <div class="filter-group">
+                <label class="filter-label" for="filter-brand">برند نمونه</label>
+                <select id="filter-brand" class="filter-select"></select>
+              </div>
+
+              <div class="filter-group" style="margin-bottom:0;">
+                <label class="filter-checkbox">
+                  <input type="checkbox" id="filter-in-stock" />
+                  <span>فقط کالاهای موجود</span>
+                </label>
+              </div>
+            </aside>
+
+            <div>
+              <div class="shop-toolbar">
+                <span class="shop-result-count" id="shop-result-count">نمایش محصولات...</span>
+                <div class="shop-sort-wrap">
+                  <label for="shop-sort">مرتب‌سازی:</label>
+                  <select id="shop-sort" class="filter-select">
+                    <option value="newest">جدیدترین</option>
+                    <option value="bestseller">پرفروش‌ترین</option>
+                    <option value="price-asc">ارزان‌ترین</option>
+                    <option value="price-desc">گران‌ترین</option>
+                    <option value="discount">بیشترین تخفیف</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="products-grid-3" id="shop-products-grid"></div>
+              <div class="pagination" id="shop-pagination" aria-label="صفحه‌بندی محصولات"></div>
+
+              <div class="sample-data-note">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                <span>محصولات، قیمت‌ها و موجودی‌های نمایش‌داده‌شده در این صفحه صرفاً داده نمونه برای آزمایش رابط کاربری هستند و به‌عنوان موجودی واقعی فروشگاه معرفی نمی‌شوند.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="js/products-data.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/payment-service.js"></script>
+    <script src="js/order.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/products.js"></script>
+  </body>
+</html>

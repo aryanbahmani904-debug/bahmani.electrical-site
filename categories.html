@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>دسته‌بندی محصولات | الکتریکی بهمنی</title>
+    <meta name="description" content="دسته‌بندی کامل تجهیزات الکتریکی شامل بخاری برقی، لامپ و روشنایی، محافظ برق، سیم و کابل، چندراهی و کلید و پریز." />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="categories">
+    <header id="site-header"></header>
+
+    <main>
+      <section class="page-header">
+        <div class="container">
+          <h1>دسته‌بندی محصولات</h1>
+          <p>به‌راحتی محصول مورد نظرت را از میان دسته‌بندی‌های فروشگاه پیدا کن.</p>
+        </div>
+      </section>
+
+      <section class="section section-soft" style="padding-top: 36px;">
+        <div class="container">
+          <div class="cat-showcase-grid" id="categories-showcase-grid"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title" id="featured-cat-title">محصولات منتخب دسته: بخاری برقی</h2>
+            </div>
+            <a href="products.html?cat=heaters" class="section-link section-link-accent" id="featured-cat-link">مشاهده همه در فروشگاه</a>
+          </div>
+          <div class="products-grid-3" id="featured-cat-products"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="js/products-data.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/payment-service.js"></script>
+    <script src="js/order.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const ui = window.BahmaniUI;
+        const cats = window.BAHMANI_CATEGORIES || [];
+        const products = (window.BAHMANI_PRODUCTS || []).filter((p) => p.visible !== false);
+
+        const grid = document.getElementById('categories-showcase-grid');
+        if (grid) {
+          grid.innerHTML = cats
+            .map((cat, idx) => {
+              const count = products.filter((p) => p.category === cat.id).length;
+              return `
+                <article class="cat-showcase-card">
+                  <div class="cat-showcase-media">
+                    <img src="${cat.image}" alt="${ui.escapeHtml(cat.name)}" loading="lazy" />
+                  </div>
+                  <div class="cat-showcase-body">
+                    <div class="cat-showcase-top">
+                      <h3>${ui.toPersianDigits(idx + 1)}. ${ui.escapeHtml(cat.name)}</h3>
+                      <span class="cat-count-text">${ui.toPersianDigits(count)} محصول نمونه</span>
+                    </div>
+                    <p>${ui.escapeHtml(cat.shortDesc)}</p>
+                    <a href="products.html?cat=${encodeURIComponent(cat.id)}" class="btn btn-primary btn-sm btn-block">مشاهده محصولات</a>
+                  </div>
+                </article>
+              `;
+            })
+            .join('');
+        }
+
+        const featGrid = document.getElementById('featured-cat-products');
+        if (featGrid) {
+          const heaters = products.filter((p) => p.category === 'heaters').slice(0, 3);
+          featGrid.innerHTML = heaters
+            .map((p) => ui.renderProductCard(p, { mode: 'offer' }))
+            .join('');
+        }
+      });
+    </script>
+  </body>
+</html>

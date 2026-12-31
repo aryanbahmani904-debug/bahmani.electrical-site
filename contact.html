@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تماس با ما | الکتریکی بهمنی</title>
+    <meta name="description" content="فرم تماس، راه‌های ارتباطی، ساعات پاسخگویی و موقعیت فروشگاه الکتریکی بهمنی." />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="contact">
+    <header id="site-header"></header>
+
+    <main>
+      <section class="page-header">
+        <div class="container">
+          <h1>چطور می‌توانیم کمکت کنیم؟</h1>
+          <p>برای دریافت راهنمایی، مشاوره خرید یا پیگیری سفارش با ما در ارتباط باش.</p>
+        </div>
+      </section>
+
+      <section class="section section-soft" style="padding-top: 32px;">
+        <div class="container">
+          <!-- 4 Contact Placeholder Cards (Exact Stitch match) -->
+          <div class="contact-cards-grid">
+            <div class="contact-info-card">
+              <span class="contact-info-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <h3>شماره تماس</h3>
+              <p id="ct-phone" dir="ltr">09186610054</p>
+            </div>
+
+            <div class="contact-info-card">
+              <span class="contact-info-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <h3>آدرس فروشگاه</h3>
+              <p id="ct-address">[نشانی دقیق فروشگاه – قابل ویرایش]</p>
+            </div>
+
+            <div class="contact-info-card">
+              <span class="contact-info-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </span>
+              <h3>ساعات پاسخگویی</h3>
+              <p id="ct-hours">[شنبه تا پنج‌شنبه – ساعات کاری فروشگاه]</p>
+            </div>
+
+            <div class="contact-info-card">
+              <span class="contact-info-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </span>
+              <h3>ایمیل</h3>
+              <p id="ct-email">[ایمیل فروشگاه – قابل ویرایش]</p>
+            </div>
+          </div>
+
+          <div class="contact-main-grid">
+            <!-- Contact Form -->
+            <form class="card-panel" id="contact-form" novalidate>
+              <h2>ارسال پیام به پشتیبانی</h2>
+
+              <div class="form-grid-2">
+                <div class="form-field">
+                  <label for="c-name">نام و نام خانوادگی <span class="form-required">*</span></label>
+                  <input type="text" id="c-name" name="name" class="form-control" placeholder="نام خود را وارد کنید" required />
+                  <span class="field-error" data-err="name"></span>
+                </div>
+                <div class="form-field">
+                  <label for="c-phone">شماره تماس <span class="form-required">*</span></label>
+                  <input type="tel" id="c-phone" name="phone" class="form-control" placeholder="0912XXXXXXX" dir="ltr" required />
+                  <span class="field-error" data-err="phone"></span>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="c-subject">موضوع پیام</label>
+                <select id="c-subject" name="subject" class="form-control">
+                  <option value="مشاوره پیش از خرید">مشاوره پیش از خرید</option>
+                  <option value="سوال درباره مشخصات محصول">سوال درباره مشخصات محصول</option>
+                  <option value="پیگیری سفارش">پیگیری سفارش</option>
+                  <option value="ثبت نظر یا پیشنهاد">ثبت نظر یا پیشنهاد</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="c-message">متن پیام <span class="form-required">*</span></label>
+                <textarea id="c-message" name="message" class="form-control" placeholder="پیام یا سوال خود را بنویسید..." required></textarea>
+                <span class="field-error" data-err="message"></span>
+              </div>
+
+              <div id="contact-form-result" style="margin-bottom:14px;display:none;"></div>
+
+              <button type="submit" class="btn btn-primary btn-lg">ارسال پیام</button>
+              <p style="font-size:0.78rem;color:var(--color-text-muted);margin-top:12px;">
+                توجه: در نسخه استاتیک GitHub Pages، فرم پیام فقط اعتبارسنجی و به‌صورت آزمایشی در مرورگر ثبت می‌شود. برای دریافت ایمیل یا پیام واقعی باید Backend یا سرویس فرم متصل شود.
+              </p>
+            </form>
+
+            <!-- Sidebar Quick Contact & Guides -->
+            <div>
+              <div class="quick-contact-box">
+                <h3>ارتباط سریع</h3>
+                <p>اطلاعات تماس و شبکه‌های اجتماعی پس از تکمیل اطلاعات واقعی فروشگاه قابل اتصال هستند. سفارش‌های خرید فقط از طریق سبد خرید داخل سایت ثبت می‌شوند.</p>
+                <div class="quick-contact-grid">
+                  <a href="tel:09186610054" class="btn btn-primary btn-sm">تماس تلفنی</a>
+                  <button type="button" class="btn btn-ghost-dark btn-sm js-placeholder-contact" data-label="واتساپ فروشگاه">واتساپ</button>
+                  <button type="button" class="btn btn-ghost-dark btn-sm js-placeholder-contact" data-label="تلگرام فروشگاه">تلگرام</button>
+                  <button type="button" class="btn btn-ghost-dark btn-sm js-placeholder-contact" data-label="اینستاگرام فروشگاه">اینستاگرام</button>
+                  <button type="button" class="btn btn-ghost-dark btn-sm js-placeholder-contact" data-label="روبیکا فروشگاه">روبیکا</button>
+                  <button type="button" class="btn btn-ghost-dark btn-sm js-placeholder-contact" data-label="بله فروشگاه">بله</button>
+                </div>
+              </div>
+
+              <div class="card-panel">
+                <h2 style="font-size:1.05rem;margin-bottom:8px;">راهنمای سریع</h2>
+                <div class="quick-guide-list">
+                  <a href="faq.html" class="quick-guide-link">
+                    <span>راهنمای خرید</span>
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+                  </a>
+                  <a href="faq.html" class="quick-guide-link">
+                    <span>سوالات متداول</span>
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+                  </a>
+                  <button type="button" class="quick-guide-link js-open-orders-inline" style="width:100%;">
+                    <span>پیگیری سفارش</span>
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+                  </button>
+                  <a href="faq.html#shipping" class="quick-guide-link">
+                    <span>شرایط ارسال</span>
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Map Location Placeholder -->
+          <div class="map-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <h3>محل قرارگیری نقشه فروشگاه</h3>
+            <p id="ct-map-note">[موقعیت مکانی و نقشه فروشگاه پس از تأیید نشانی درج می‌شود]</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="js/products-data.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/payment-service.js"></script>
+    <script src="js/order.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const ui = window.BahmaniUI;
+        const cfg = (window.BAHMANI_CONFIG && window.BAHMANI_CONFIG.contact) || {};
+        if (cfg.phone) document.getElementById('ct-phone').textContent = cfg.phone;
+        if (cfg.address) document.getElementById('ct-address').textContent = cfg.address;
+        if (cfg.workingHours) document.getElementById('ct-hours').textContent = cfg.workingHours;
+        if (cfg.email) document.getElementById('ct-email').textContent = cfg.email;
+        if (cfg.mapNote) document.getElementById('ct-map-note').textContent = cfg.mapNote;
+
+        document.querySelectorAll('.js-placeholder-contact').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            ui.showToast(`${btn.dataset.label} هنوز تکمیل نشده است (Placeholder).`);
+          });
+        });
+
+        document.querySelector('.js-open-orders-inline')?.addEventListener('click', () => {
+          ui.openOrdersModal();
+        });
+
+        const form = document.getElementById('contact-form');
+        const resultBox = document.getElementById('contact-form-result');
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = form.name.value.trim();
+          const phone = ui.toLatinDigits(form.phone.value.trim()).replace(/[\s-]/g, '');
+          const message = form.message.value.trim();
+          let ok = true;
+
+          form.querySelector('[data-err="name"]').textContent = '';
+          form.querySelector('[data-err="phone"]').textContent = '';
+          form.querySelector('[data-err="message"]').textContent = '';
+
+          if (name.length < 3) {
+            form.querySelector('[data-err="name"]').textContent = 'لطفاً نام خود را وارد کنید.';
+            ok = false;
+          }
+          if (phone.length < 7) {
+            form.querySelector('[data-err="phone"]').textContent = 'شماره تماس معتبر وارد کنید.';
+            ok = false;
+          }
+          if (message.length < 8) {
+            form.querySelector('[data-err="message"]').textContent = 'متن پیام باید حداقل ۸ کاراکتر باشد.';
+            ok = false;
+          }
+
+          if (!ok) return;
+
+          resultBox.style.display = 'block';
+          resultBox.className = 'notice-box notice-success';
+          resultBox.innerHTML = `${ui.icon('check')}<div>پیام شما به‌صورت آزمایشی ثبت شد. در نسخه متصل به سرور، پیام مستقیماً برای پشتیبانی ارسال خواهد شد.</div>`;
+          form.reset();
+          ui.showToast('پیام شما با موفقیت اعتبارسنجی و ثبت آزمایشی شد.');
+        });
+      });
+    </script>
+  </body>
+</html>
